@@ -530,7 +530,7 @@ Pourquoi valider deux fois ? Côté client pour le confort (réponse immédiate)
 - [ ] Un post créé apparaît sur `/profile/<votre nom>`.
 - [ ] Commits réguliers, poussés sur GitHub.
 
-Rendu : la branche `main` de votre dépôt `chirpy` à **[date et heure limites]**.
+Rendu : la branche `main` de votre dépôt `chirpy` à **vendredi 18 décembre 2026, 23h59**.
 
 ---
 
