@@ -1,0 +1,26 @@
+/* Champ de formulaire réutilisable (jour 2, tâche C6).
+   <div class="field">
+     <label class="field__label">
+     [le champ]
+     <p class="field__hint">  ou  <p class="field__error" role="alert">   */
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field__label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.field__hint {
+  font-size: 13px;
+  color: var(--c-text-muted);
+}
+
+.field__error {
+  font-size: 14px;
+  color: var(--c-error);
+}

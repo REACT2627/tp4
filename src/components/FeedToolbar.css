@@ -1,0 +1,60 @@
+/* Barre au-dessus du fil : recherche + tri (jour 2, tâches en autonomie).
+   Structure attendue :
+   <div class="feed-toolbar">
+     <div class="search"><input class="search__input" type="search"></div>
+     <div class="segmented" role="group">
+       <button class="segmented__btn" aria-pressed="true|false">   */
+
+.feed-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.search {
+  flex: 1;
+  min-width: 200px;
+}
+
+.search__input {
+  width: 100%;
+  padding: 10px var(--space-4);
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: var(--c-surface);
+  transition: border-color var(--duration) var(--ease);
+}
+
+.search__input:focus {
+  border-color: var(--c-accent);
+}
+
+/* Contrôle segmenté : boutons bascule groupés */
+.segmented {
+  display: inline-flex;
+  padding: 3px;
+  border: 1px solid var(--c-border);
+  border-radius: var(--radius-pill);
+  background: var(--c-surface);
+}
+
+.segmented__btn {
+  padding: 6px var(--space-4);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--c-text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color var(--duration) var(--ease),
+    color var(--duration) var(--ease);
+}
+
+.segmented__btn[aria-pressed="true"] {
+  background: var(--c-accent-soft);
+  color: var(--c-accent);
+}

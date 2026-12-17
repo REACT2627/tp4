@@ -1,0 +1,38 @@
+.feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* État vide : un message, pas une zone blanche */
+.feed-empty {
+  padding: var(--space-6) var(--space-5);
+  border: 2px dashed var(--c-border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  color: var(--c-text-muted);
+}
+
+.feed-empty__title {
+  font-weight: 500;
+  color: var(--c-text);
+}
+
+/* Jour 3 : chargement et erreur réseau */
+.feed-status {
+  padding: var(--space-6) var(--space-5);
+  text-align: center;
+  color: var(--c-text-muted);
+}
+
+.feed-status--error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  color: var(--c-error);
+}
+
+.feed-status--error p {
+  margin: 0;
+}
